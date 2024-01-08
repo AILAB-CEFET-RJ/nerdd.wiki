@@ -1,0 +1,1 @@
+Testes Spacy e Chat-GPT
